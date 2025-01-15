@@ -36,7 +36,7 @@ function cleanMove(move: string) {
 const Chessboard = () => {
   const containerRef = useRef<HTMLDivElement>(null)
   const chessgroundRef = useRef<Api | null>(null)
-  const { address } = useAccount() // useGiveUp
+  const { address } = useAccount()
 
   const {
     gameId,
