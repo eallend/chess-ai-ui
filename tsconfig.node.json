@@ -1,0 +1,10 @@
+{
+  "extends": "@fluent.xyz/ts-config/tsconfig.node.json",
+  "include": ["vite.config.ts"],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+  }
+}

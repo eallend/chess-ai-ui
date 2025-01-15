@@ -1,0 +1,8 @@
+{
+  "extends": [
+    "@fluent.xyz/eslint-config/eslintrc.app.json"
+  ],
+  "rules": {
+    "jsx-a11y/img-redundant-alt": "off"
+  }
+}
